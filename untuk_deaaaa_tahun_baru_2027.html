@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#241713">
+<title>Untuk Dea — 2027</title>
+<style>
+:root{
+  --ink:#241713;--wine:#762f38;--rose:#c77c78;--cream:#f6eee2;
+  --paper:#fffaf2;--gold:#c6a36a;--muted:#8d776c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;z-index:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E")}
+*{ -webkit-tap-highlight-color:transparent }
+.hero{min-height:100svh;position:relative;overflow:hidden;display:grid;place-items:center;padding:45px 22px;background:linear-gradient(145deg,#211511 0%,#42231f 55%,#6c3436 100%);color:var(--cream);text-align:center}
+.hero:before,.hero:after{content:"";position:absolute;width:55vw;height:55vw;max-width:650px;max-height:650px;border:1px solid #d8b77c38;border-radius:50%;animation:turn 48s linear infinite}
+.hero:after{width:72vw;height:72vw;animation-direction:reverse;opacity:.45}
+@keyframes turn{to{transform:rotate(360deg)}}
+.hero-inner{position:relative;z-index:1;max-width:760px}
+.kicker{font:11px Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#dfc18d}
+.hero h1{font-weight:normal;font-size:clamp(4.5rem,16vw,9.5rem);line-height:.78;letter-spacing:-.075em;margin:34px 0 24px}
+.hero h1 em{display:block;font-size:.24em;letter-spacing:.28em;text-transform:uppercase;font-style:normal;margin:25px 0;color:#e2c99e}
+.hero p{font:14px/1.9 Arial,sans-serif;color:#e6d9cd;max-width:440px;margin:0 auto}
+.hero p strong{color:#f1c7b9;font-weight:normal}
+.date{margin-top:58px;font:10px Arial,sans-serif;letter-spacing:.3em;color:#d7b77f}
+.scroll{position:absolute;bottom:27px;left:0;right:0;font:9px Arial,sans-serif;letter-spacing:.25em;color:#cbb7a5;text-transform:uppercase}
+.scroll:after{content:"";display:block;width:1px;height:32px;background:#c6a36a;margin:13px auto 0;animation:drop 1.7s infinite}
+@keyframes drop{50%{transform:scaleY(.45);transform-origin:top;opacity:.35}}
+main{position:relative;z-index:1}
+.intro{padding:90px 20px 30px;text-align:center}
+.eyebrow{font:10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--wine)}
+.intro h2{font-size:clamp(2rem,7vw,3.7rem);font-weight:normal;margin:18px 0 0;letter-spacing:-.04em}
+.letter-wrap{padding:25px 18px 95px}
+.letter{max-width:680px;margin:auto;background:var(--paper);padding:clamp(27px,7vw,68px);position:relative;box-shadow:0 22px 65px #3c21151a;border:1px solid #e7d8c3}
+.letter:before{content:"";position:absolute;inset:10px;border:1px solid #d8c5a6;pointer-events:none}
+.letter>*{position:relative}
+.letter .to{font-size:1.45rem;font-style:italic;color:var(--wine);margin:0 0 27px}
+.letter p{font-size:clamp(1rem,2.6vw,1.12rem);line-height:2;color:#49382f;margin:0 0 19px}
+.letter .wish{color:var(--wine);font-style:italic;font-size:1.16rem}
+.letter .sign{margin-top:34px;text-align:right;color:var(--wine);font-style:italic}
+.flower{display:block;text-align:center;color:var(--gold);font-size:25px;margin:32px 0 4px}
+.memory{background:#e8d9c8;padding:76px 20px;text-align:center}
+.memory-inner{max-width:600px;margin:auto}
+.memory h2{font-size:clamp(2rem,7vw,3.2rem);font-weight:normal;margin:17px 0}
+.memory p{font:14px/1.9 Arial,sans-serif;color:#675349;max-width:450px;margin:0 auto 27px}
+button{border:1px solid var(--wine);background:var(--wine);color:#fff8f0;padding:15px 24px;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:.25s}
+button:hover{background:transparent;color:var(--wine);transform:translateY(-2px)}
+#hidden-note{max-width:500px;margin:0 auto;color:var(--wine);font-size:1.2rem;line-height:1.9;opacity:0;max-height:0;overflow:hidden;transition:opacity .7s, max-height .7s,margin .7s}
+#hidden-note.open{opacity:1;max-height:250px;margin-top:30px}
+footer{background:#241713;color:#c6a36a;text-align:center;padding:28px 15px;font:9px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.heart{color:#c77c78}
+@media(max-width:520px){.hero{min-height:92svh}.hero:before{width:95vw;height:95vw}.hero:after{width:120vw;height:120vw}.intro{padding-top:65px}.letter-wrap{padding-bottom:65px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="kicker">a new chapter begins</div>
+    <h1><em>hello,</em>2027</h1>
+    <p>Untuk seseorang yang membuat banyak hari terasa lebih hangat.<br><strong>Untuk Deaaaa, dari Nasrul.</strong></p>
+    <div class="date">01 · 01 · 2027</div>
+  </div>
+  <div class="scroll">ada sedikit pesan untukmu</div>
+</header>
+
+<main>
+  <section class="intro">
+    <div class="eyebrow">a letter from the heart</div>
+    <h2>Dear Deaaaa<span class="heart">,</span></h2>
+  </section>
+  <section class="letter-wrap">
+    <article class="letter">
+      <p class="to">Deaaaa,</p>
+      <p>Selamat tahun baru, yaa. Nggak kerasa kita sudah sampai di halaman pertama tahun yang baru lagi. Sebelum semuanya mulai sibuk, Nasrul cuma mau bilang terima kasih karena sudah jadi bagian dari banyak cerita di hidup Nasrul.</p>
+      <p>Terima kasih buat obrolan random kita, tawa yang kadang nggak jelas sebabnya, perhatian kecil, dan waktu-waktu sederhana yang ternyata selalu Nasrul ingat. Mungkin buat orang lain itu hal biasa, tapi buat Nasrul, punya Dea di beberapa bagian perjalanan ini berarti banyak.</p>
+      <p>Nasrul tahu, tahun kemarin nggak semuanya berjalan mulus. Ada hari ketika kita sama-sama capek, ada waktu yang nggak cocok, dan mungkin ada kata-kata yang kurang tepat. Tapi Nasrul berharap, kalau nanti ada hal seperti itu lagi, kita tetap mau ngobrol baik-baik. Jangan buru-buru menyerah cuma karena satu hari sedang nggak baik, ya.</p>
+      <p>Di tahun 2027 ini, Nasrul pengin lihat Dea makin bahagia, makin percaya sama diri sendiri, dan berhasil melewati hal-hal yang sedang Dea usahakan. Semoga sekolah, keluarga, mimpi, dan semua urusan Dea diberi kemudahan. Kalau capek, istirahat dulu. Nggak perlu selalu kuat setiap waktu.</p>
+      <p>Untuk kita, semoga tahun ini punya lebih banyak cerita baik. Semoga ada waktu buat jalan bareng, nyobain hal-hal baru, memenuhi rencana yang kemarin belum sempat terlaksana, dan mengumpulkan kenangan kecil yang suatu hari bisa kita ceritakan lagi sambil senyum-senyum sendiri.</p>
+      <p>Nasrul nggak bisa janji semuanya akan selalu sempurna. Tapi Nasrul mau terus belajar jadi lebih baik, lebih sabar, dan lebih bisa mengerti Dea. Kita jalanin pelan-pelan, saling dukung, dan saling jaga. Nggak harus selalu hebat, yang penting jangan berhenti berusaha.</p>
+      <p class="wish">Happy New Year, Deaaaa. Semoga tahun ini membawa banyak hal baik untuk kamu, untuk Nasrul, dan untuk cerita kita. I’m so lucky to have you. <span class="heart">♥</span></p>
+      <span class="flower">✳</span>
+      <p class="sign">With love,<br>Nasrul</p>
+    </article>
+  </section>
+
+  <section class="memory">
+    <div class="memory-inner">
+      <div class="eyebrow">before you go</div>
+      <h2>Satu hal lagi…</h2>
+      <p>Ada pesan kecil yang sengaja Nasrul simpan di sini. Buka kalau Dea sudah selesai baca, yaa.</p>
+      <button id="reveal" type="button">Buka pesan kecil</button>
+      <div id="hidden-note">Semoga, di antara banyak hal baru yang datang tahun ini, kita tetap jadi salah satu hal baik yang saling kita syukuri. Nasrul sayang Deaaaa. <span class="heart">♥</span></div>
+    </div>
+  </section>
+</main>
+<footer>made for deaaaa · with love, nasrul · 2027</footer>
+<script>
+document.getElementById('reveal').addEventListener('click',function(){
+  const note=document.getElementById('hidden-note');
+  note.classList.toggle('open');
+  this.textContent=note.classList.contains('open')?'pesan dibuka ♥':'buka pesan kecil';
+});
+</script>
+</body>
+</html>
